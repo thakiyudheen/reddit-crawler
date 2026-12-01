@@ -14,12 +14,10 @@
     "postinstall": "node node_modules/puppeteer/install.mjs"
   },
   "dependencies": {
+    "dotenv": "^16.4.5",
     "express": "^5.3.0",
     "puppeteer": "^25.10.0",
     "puppeteer-extra": "^3.3.6",
     "puppeteer-extra-plugin-stealth": "^2.11.2"
-  },
-  "devDependencies": {
-    "dotenv": "^16.4.5"
   }
 }
