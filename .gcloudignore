@@ -1,0 +1,12 @@
+.gcloudignore
+.git
+.gitignore
+node_modules
+.cache
+.env
+.session
+svc-acc.json
+output
+*.csv
+.DS_Store
+.logs

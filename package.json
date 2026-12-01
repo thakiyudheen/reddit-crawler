@@ -1,0 +1,25 @@
+{
+  "name": "http-reddit-questions-crawler",
+  "version": "1.0.0",
+  "description": "Searches Reddit for posts by keyword and writes topics and URLs to a sheet webhook",
+  "main": "index.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node local.js",
+    "auth:check": "node auth-check.js",
+    "export-rows": "node exportRowsCsv.js",
+    "save:session": "node scripts/save-reddit-cookies.js",
+    "deploy:dev": "DEPLOYMENT_ENV=dev RESOURCE_NAME_PREFIX=dev bash _deployment/deploy.sh",
+    "deploy:prod": "DEPLOYMENT_ENV=prod RESOURCE_NAME_PREFIX=prod bash _deployment/deploy.sh",
+    "postinstall": "node node_modules/puppeteer/install.mjs"
+  },
+  "dependencies": {
+    "express": "^5.3.0",
+    "puppeteer": "^25.10.0",
+    "puppeteer-extra": "^3.3.6",
+    "puppeteer-extra-plugin-stealth": "^2.11.2"
+  },
+  "devDependencies": {
+    "dotenv": "^16.4.5"
+  }
+}
