@@ -581,7 +581,7 @@ async function openRedditSession({ headless = false } = {}) {
   const launchOptions = {
     headless,
     defaultViewport: headless ? DEFAULT_VIEWPORT : null,
-    timeout: 60000,
+    // timeout: 60000,
     args: [
       '--no-sandbox',
       '--disable-setuid-sandbox',
